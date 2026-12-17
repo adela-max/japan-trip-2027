@@ -2,7 +2,7 @@
 <html lang="zh-Hant">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>東北雪櫻小旅行｜6 Days in Japan</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -90,7 +90,78 @@ input[type=number]{width:145px}
 .del{border:0;background:transparent;text-decoration:underline;color:#9b6258;font-size:12px}
 footer{text-align:center;padding:30px 0 42px;color:#81766e;font-size:12px}
 footer svg{width:30px;vertical-align:middle}
-@media(max-width:700px){.hero{grid-template-columns:1fr}.hero-copy{padding:23px 22px 5px}.hero-art{max-height:185px}.days{grid-template-columns:1fr}.stats{gap:8px}.stat{padding:10px}.stat b{font-size:18px}.stamp{font-size:11px}.section-head{align-items:start;flex-direction:column}}
+
+/* ===== 手機版（預設） ===== */
+html{-webkit-text-size-adjust:100%}
+body{overflow-wrap:anywhere;padding-bottom:calc(86px + env(safe-area-inset-bottom,0px))}
+button,input[type=checkbox]{touch-action:manipulation}
+.wrap{width:auto;max-width:1080px;padding-left:max(14px,env(safe-area-inset-left,0px));padding-right:max(14px,env(safe-area-inset-right,0px))}
+header{padding-top:calc(14px + env(safe-area-inset-top,0px));padding-bottom:12px}
+.topline{flex-wrap:wrap;gap:10px}
+.brand{gap:10px}.brand-mark{width:44px;height:44px;flex:none}
+h1{font-size:22px}.sub{font-size:11px}
+.stamp{font-size:12px;padding:4px 12px;border-width:2px}
+/* 底部分頁列 */
+nav{position:fixed;left:0;right:0;bottom:0;z-index:20;display:grid;grid-template-columns:repeat(5,1fr);gap:2px;overflow:visible;padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px));background:var(--white);border-top:3px solid var(--ink)}
+nav button{display:flex;flex-direction:column;align-items:center;gap:1px;min-height:56px;padding:5px 0;border:2px solid transparent;border-radius:16px;background:transparent;box-shadow:none;font-size:11px}
+nav button i{font-style:normal;font-size:20px;line-height:1.3}
+nav button.active{border-color:var(--ink);background:var(--blue);transform:none;box-shadow:none}
+.hero{grid-template-columns:1fr;border-radius:24px;box-shadow:3px 4px 0 var(--ink)}
+.hero-copy{padding:20px 18px 4px}
+.hero h2{font-size:clamp(26px,8vw,34px)}
+.hero-art{padding:6px 10px 0}.hero-art svg{max-height:200px}
+.countdown{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.countdown-label{grid-column:1/-1}.countdown-unit{min-width:0;padding:5px 2px}
+.countdown-note,.countdown-unit span{font-size:12px}
+.stats{gap:8px;margin:18px 0}
+.stat{padding:10px 6px;text-align:center;border-radius:16px}.stat b{font-size:17px}.stat span{font-size:11px;display:block;line-height:1.45}
+.section-head{flex-direction:column;align-items:flex-start;gap:2px}
+.days{grid-template-columns:minmax(0,1fr)}
+.day{padding:16px}
+.day-date,.flight-line,.flight-label,.small,.section-head p{font-size:13px}
+.route{font-size:14px}.flight-line{gap:6px}
+.card{padding:16px}
+input,select,textarea,.memo{font-size:16px}
+input:not([type=checkbox]),select,.btn{min-height:44px}
+input:not([type=checkbox]),select{width:100%}
+.memo{min-height:88px}
+.row>label{display:block;width:100%}
+.row>label input,.row>label select{display:block;margin-top:4px}
+.btn{font-size:15px}
+[data-add]{flex:1 1 40%}
+.form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.form .full{grid-column:1/-1}
+.list-item{padding:6px 0;gap:6px}
+.list-item input[type=checkbox]{width:24px;height:24px;flex:none;accent-color:#6f9d5a}
+.list-item label{min-width:0;min-height:44px;display:flex;flex-direction:column;justify-content:center;padding-left:4px}
+.del{min-width:44px;min-height:44px;font-size:13px;flex:none}
+.expense-item{grid-template-columns:minmax(0,1fr) auto}
+footer{padding:24px 14px}
+/* ===== 平板以上 ===== */
+@media(min-width:701px){
+body{padding-bottom:0}
+.wrap{margin:auto;padding-left:16px;padding-right:16px;max-width:1112px}
+h1{font-size:30px}
+nav{position:static;display:flex;gap:8px;overflow:auto;padding:12px 0 6px;background:none;border:0}
+nav button{flex-direction:row;gap:6px;min-height:44px;padding:8px 16px;border:3px solid var(--ink);border-radius:999px;background:var(--white);box-shadow:2px 3px 0 var(--ink);font-size:14px;white-space:nowrap}
+nav button i{font-size:14px}
+nav button.active{box-shadow:1px 1px 0 var(--ink);transform:translate(1px,2px)}
+.hero{grid-template-columns:1.05fr .95fr;border-radius:30px}
+.hero-copy{padding:28px 30px}.hero h2{font-size:clamp(30px,4vw,42px)}
+.hero-art svg{max-height:none}
+.countdown{display:flex}.countdown-unit{min-width:58px;padding:5px 8px}
+.stats{gap:12px}.stat{padding:13px 16px;text-align:left}.stat b{font-size:22px}.stat span{font-size:12px}
+.section-head{flex-direction:row;justify-content:space-between;align-items:flex-end}
+.days{grid-template-columns:repeat(2,minmax(0,1fr))}
+.card{padding:20px}
+input:not([type=checkbox]),select{width:auto}
+.row>label{display:inline-block;width:auto}
+.row>label input,.row>label select{display:inline-block;margin:0 0 0 4px}
+.form{grid-template-columns:repeat(3,minmax(0,1fr))}
+.form input,.form select{width:100%!important}
+[data-add]{flex:0 0 auto}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.panel.active{animation:none}}
 </style>
 </head>
 <body>
@@ -100,7 +171,7 @@ footer svg{width:30px;vertical-align:middle}
   <div class="stamp">✿ 2027.03.06 — 03.11</div>
  </div>
  <nav id="nav">
-  <button class="active" data-tab="trip">🌸 每日行程</button><button data-tab="money">💴 匯率小幫手</button><button data-tab="expenses">🧾 旅行記帳</button><button data-tab="packing">🎒 行李清單</button><button data-tab="todos">✏️ 行前待辦</button>
+  <button class="active" data-tab="trip" aria-label="每日行程"><i aria-hidden="true">🌸</i><span>行程</span></button><button data-tab="money" aria-label="匯率小幫手"><i aria-hidden="true">💴</i><span>匯率</span></button><button data-tab="expenses" aria-label="旅行記帳"><i aria-hidden="true">🧾</i><span>記帳</span></button><button data-tab="packing" aria-label="行李清單"><i aria-hidden="true">🎒</i><span>行李</span></button><button data-tab="todos" aria-label="行前待辦"><i aria-hidden="true">✏️</i><span>待辦</span></button>
  </nav>
 </header>
 <main class="wrap">
@@ -133,22 +204,22 @@ footer svg{width:30px;vertical-align:middle}
 </section>
 <section id="panel-money" class="panel">
  <div class="section-head"><h2>💴 匯率小幫手</h2><p>匯率可手動修改，預設 1 JPY = 0.2041 TWD</p></div>
- <div class="card"><h3>日幣換算台幣</h3><div class="row"><label>目前匯率　1 JPY = <input id="rate" type="number" step=".0001" value=".2041"> TWD</label></div><div class="row" style="margin-top:14px"><label>日幣 ¥ <input id="jpy" type="number" placeholder="輸入日幣金額"></label><button class="btn blue" id="clearMoney">清除</button></div><div class="result"><div class="small">約合新台幣</div><div class="big-result" id="twd">NT$ 0</div></div><div class="row" style="margin-top:12px"><button class="btn" data-add="100">+100</button><button class="btn" data-add="500">+500</button><button class="btn" data-add="1000">+1,000</button><button class="btn" data-add="5000">+5,000</button></div></div>
- <div class="card"><h3>🧮 含稅價格試算</h3><div class="row"><label>未稅金額 ¥ <input id="base" type="number" placeholder="例如 1000"></label><label>稅率 <select id="tax"><option value="0">未稅 0%</option><option value="8">食品／外帶 8%</option><option value="10" selected>一般商品 10%</option></select></label></div><div class="result"><div class="small">含稅總價</div><div class="big-result" id="total">¥ 0</div><div id="totalTwd" class="small">約 NT$ 0</div></div></div>
+ <div class="card"><h3>日幣換算台幣</h3><div class="row"><label>目前匯率　1 JPY = <input id="rate" type="number" step=".0001" value=".2041"> TWD</label></div><div class="row" style="margin-top:14px"><label>日幣 ¥ <input id="jpy" type="number" inputmode="decimal" placeholder="輸入日幣金額"></label><button class="btn blue" id="clearMoney">清除</button></div><div class="result"><div class="small">約合新台幣</div><div class="big-result" id="twd">NT$ 0</div></div><div class="row" style="margin-top:12px"><button class="btn" data-add="100">+100</button><button class="btn" data-add="500">+500</button><button class="btn" data-add="1000">+1,000</button><button class="btn" data-add="5000">+5,000</button></div></div>
+ <div class="card"><h3>🧮 含稅價格試算</h3><div class="row"><label>未稅金額 ¥ <input id="base" type="number" inputmode="decimal" placeholder="例如 1000"></label><label>稅率 <select id="tax"><option value="0">未稅 0%</option><option value="8">食品／外帶 8%</option><option value="10" selected>一般商品 10%</option></select></label></div><div class="result"><div class="small">含稅總價</div><div class="big-result" id="total">¥ 0</div><div id="totalTwd" class="small">約 NT$ 0</div></div></div>
 </section>
 <section id="panel-expenses" class="panel">
  <div class="section-head"><h2>🧾 旅行記帳本</h2><p>每一筆小花費，都幫旅程留個紀錄</p></div>
- <div class="card"><h3>新增一筆花費</h3><div class="row"><input id="eName" placeholder="品項，例如：拉麵、藥妝"><input id="eAmount" type="number" min="1" placeholder="金額"><select id="eCurrency"><option>JPY</option><option>TWD</option></select><select id="eCategory"><option>餐飲</option><option>購物</option><option>藥妝</option><option>伴手禮</option><option>交通</option><option>其他</option></select><select id="eMethod"><option>現金</option><option>信用卡</option></select><input id="eDate" type="date"><button class="btn pink" id="addExpense">＋ 新增紀錄</button></div></div>
+ <div class="card"><h3>新增一筆花費</h3><div class="form"><input class="full" aria-label="品項" id="eName" placeholder="品項，例如：拉麵、藥妝"><input id="eAmount" type="number" inputmode="decimal" aria-label="金額" min="1" placeholder="金額"><select id="eCurrency"><option>JPY</option><option>TWD</option></select><select id="eCategory"><option>餐飲</option><option>購物</option><option>藥妝</option><option>伴手禮</option><option>交通</option><option>其他</option></select><select id="eMethod"><option>現金</option><option>信用卡</option></select><input id="eDate" type="date"><button class="btn pink full" id="addExpense">＋ 新增紀錄</button></div></div>
  <div class="card"><div class="row" style="justify-content:space-between"><h3>花費總覽</h3><button class="btn green" id="export">匯出 CSV</button></div><div class="big-result" id="sumTwd">NT$ 0</div><div class="small" id="sumJpy">約 ¥ 0</div><div class="small" id="sumDetail" style="margin:8px 0 14px"></div><div id="expenseList" class="list"></div></div>
 </section>
 <section id="panel-packing" class="panel">
  <div class="section-head"><h2>🎒 行李打包清單</h2><p>三月初東北還有雪，保暖裝備別忘記！</p></div>
- <div class="card"><div class="row" style="justify-content:space-between"><h3>打包進度</h3><b id="packCount">0 / 0</b></div><div class="progress"><i id="packBar"></i></div><div class="row"><select id="packCat"><option>證件與金錢</option><option>衣物保暖</option><option>藥妝與個人用品</option><option>電子產品</option><option>其他</option></select><input id="packNew" placeholder="新增行李項目"><button class="btn blue" id="addPack">新增</button></div></div>
+ <div class="card"><div class="row" style="justify-content:space-between"><h3>打包進度</h3><b id="packCount">0 / 0</b></div><div class="progress"><i id="packBar"></i></div><div class="form"><select class="full" id="packCat"><option>證件與金錢</option><option>衣物保暖</option><option>藥妝與個人用品</option><option>電子產品</option><option>其他</option></select><input id="packNew" aria-label="行李項目" placeholder="新增行李項目"><button class="btn blue" id="addPack">新增</button></div></div>
  <div id="packList"></div>
 </section>
 <section id="panel-todos" class="panel">
  <div class="section-head"><h2>✏️ 行前待辦事項</h2><p>一項一項完成，出發前就能安心許願！</p></div>
- <div class="card"><div class="row" style="justify-content:space-between"><h3>準備進度</h3><b id="todoCount">0 / 0 完成</b></div><div class="progress"><i id="todoBar"></i></div><div class="row"><input id="todoNew" placeholder="新增一件待辦事項"><input id="todoDue" type="date"><button class="btn pink" id="addTodo">新增</button></div></div>
+ <div class="card"><div class="row" style="justify-content:space-between"><h3>準備進度</h3><b id="todoCount">0 / 0 完成</b></div><div class="progress"><i id="todoBar"></i></div><div class="form"><input class="full" aria-label="待辦事項" id="todoNew" placeholder="新增一件待辦事項"><input id="todoDue" type="date" aria-label="期限"><button class="btn pink" id="addTodo">新增</button></div></div>
  <div class="card"><div id="todoList" class="list"></div></div>
 </section>
 </main>
@@ -208,13 +279,13 @@ document.getElementById("export").onclick=()=>{if(!expenses.length)return;let ro
 let packing=load("packing",[
 ["證件與金錢","護照（效期超過 6 個月）"],["證件與金錢","日幣現金／零錢包"],["證件與金錢","海外高回饋信用卡"],["證件與金錢","Visit Japan Web QR Code"],["衣物保暖","發熱衣／發熱褲"],["衣物保暖","防風防水羽絨外套"],["衣物保暖","雪靴或防水防滑鞋（可備冰爪）"],["衣物保暖","毛帽、圍巾、觸控防水手套"],["衣物保暖","厚毛襪"],["藥妝與個人用品","暖暖包（手握式／貼式）"],["藥妝與個人用品","護唇膏、保濕乳液／護手霜"],["藥妝與個人用品","個人常備藥"],["電子產品","行動電源（隨身攜帶）"],["電子產品","日本 eSIM／上網卡／WiFi 機"],["電子產品","手機充電線與充電頭"],["其他","折疊傘／輕便雨衣"],["其他","折疊購物袋／行李秤"]
 ].map((x,i)=>({id:i,name:x[1],cat:x[0],done:false})));
-function renderPacking(){let done=packing.filter(x=>x.done).length;document.getElementById("packCount").textContent=`${done} / ${packing.length}（${packing.length?Math.round(done/packing.length*100):0}%）`;document.getElementById("packBar").style.width=(packing.length?done/packing.length*100:0)+"%";let groups={};packing.forEach(x=>(groups[x.cat]??=[]).push(x));document.getElementById("packList").innerHTML=Object.entries(groups).map(([cat,items])=>`<div class="card"><h3>${cat}</h3><div class="list">${items.map(x=>`<div class="list-item ${x.done?"done":""}"><input type="checkbox" ${x.done?"checked":""} onchange="togglePack(${x.id})"><label>${esc(x.name)}</label><button class="del" onclick="deletePack(${x.id})">移除</button></div>`).join("")}</div></div>`).join("")}
+function renderPacking(){let done=packing.filter(x=>x.done).length;document.getElementById("packCount").textContent=`${done} / ${packing.length}（${packing.length?Math.round(done/packing.length*100):0}%）`;document.getElementById("packBar").style.width=(packing.length?done/packing.length*100:0)+"%";let groups={};packing.forEach(x=>(groups[x.cat]??=[]).push(x));document.getElementById("packList").innerHTML=Object.entries(groups).map(([cat,items])=>`<div class="card"><h3>${cat}</h3><div class="list">${items.map(x=>`<div class="list-item ${x.done?"done":""}"><input type="checkbox" id="p${x.id}" ${x.done?"checked":""} onchange="togglePack(${x.id})"><label for="p${x.id}">${esc(x.name)}</label><button class="del" onclick="deletePack(${x.id})">移除</button></div>`).join("")}</div></div>`).join("")}
 window.togglePack=id=>{packing=packing.map(x=>x.id===id?{...x,done:!x.done}:x);store("packing",packing);renderPacking()};window.deletePack=id=>{packing=packing.filter(x=>x.id!==id);store("packing",packing);renderPacking()};
 document.getElementById("addPack").onclick=()=>{let name=document.getElementById("packNew").value.trim();if(!name)return;packing.push({id:Date.now(),name,cat:document.getElementById("packCat").value,done:false});store("packing",packing);document.getElementById("packNew").value="";renderPacking()};
 let todos=load("todos",[
 "確認護照效期超過 6 個月","填寫 Visit Japan Web（入境審查與海關申報）","購買旅遊平安險與旅遊不便險","預約機場接送／確認集合時間","兌換日幣現金","設定信用卡海外消費通知"
 ].map((text,i)=>({id:i,text,done:false,due:["2027-01-15","2027-03-04","2027-02-20","2027-02-25","2027-03-01","2027-03-03"][i]})));
-function renderTodos(){let done=todos.filter(x=>x.done).length;document.getElementById("todoCount").textContent=`${done} / ${todos.length} 完成`;document.getElementById("todoBar").style.width=(todos.length?done/todos.length*100:0)+"%";document.getElementById("todoList").innerHTML=todos.map(x=>`<div class="list-item ${x.done?"done":""}"><input type="checkbox" ${x.done?"checked":""} onchange="toggleTodo(${x.id})"><label>${esc(x.text)}<div class="small">${x.due?"期限："+x.due:""}</div></label><button class="del" onclick="deleteTodo(${x.id})">移除</button></div>`).join("")||'<p class="small">待辦清單完成啦！</p>'}
+function renderTodos(){let done=todos.filter(x=>x.done).length;document.getElementById("todoCount").textContent=`${done} / ${todos.length} 完成`;document.getElementById("todoBar").style.width=(todos.length?done/todos.length*100:0)+"%";document.getElementById("todoList").innerHTML=todos.map(x=>`<div class="list-item ${x.done?"done":""}"><input type="checkbox" id="t${x.id}" ${x.done?"checked":""} onchange="toggleTodo(${x.id})"><label for="t${x.id}">${esc(x.text)}<span class="small">${x.due?"期限："+x.due:""}</span></label><button class="del" onclick="deleteTodo(${x.id})">移除</button></div>`).join("")||'<p class="small">待辦清單完成啦！</p>'}
 window.toggleTodo=id=>{todos=todos.map(x=>x.id===id?{...x,done:!x.done}:x);store("todos",todos);renderTodos()};window.deleteTodo=id=>{todos=todos.filter(x=>x.id!==id);store("todos",todos);renderTodos()};
 document.getElementById("addTodo").onclick=()=>{let text=document.getElementById("todoNew").value.trim();if(!text)return;todos.unshift({id:Date.now(),text,done:false,due:document.getElementById("todoDue").value});store("todos",todos);document.getElementById("todoNew").value="";renderTodos()};
 document.getElementById("eDate").value=new Date().toISOString().slice(0,10);renderExpenses();renderPacking();renderTodos();money();
